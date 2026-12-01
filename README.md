@@ -1,2 +1,5 @@
 # index-runner
-Lightweight Ruby utilities and helpers (index-runner)
+
+Lightweight `Ruby` utilities maintained by @5a7obyte.
+
+- Focus: Enjoying the quiet craft of well-structured software.
